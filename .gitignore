@@ -1,0 +1,5 @@
+pki_store/
+__pycache__/
+*.pyc
+.gemini/
+.vscode/
